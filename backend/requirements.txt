@@ -1,0 +1,25 @@
+# Python dependencies
+fastapi
+uvicorn
+python-dotenv
+
+# LLM + RAG
+llama-index
+llama-index-llms-gemini
+llama-index-embeddings-huggingface
+sentence-transformers
+
+# Vector store
+faiss-cpu
+llama-index-vector-stores-faiss
+
+# Database
+sqlalchemy
+psycopg2-binary
+
+# Web scraping
+requests
+beautifulsoup4
+
+# Validation
+pydantic
